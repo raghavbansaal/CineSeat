@@ -1,0 +1,6 @@
+com\moviebooking\movie_ticket_booking\model\Movie.class
+com\moviebooking\movie_ticket_booking\model\Theatre.class
+com\moviebooking\movie_ticket_booking\model\Seat.class
+com\moviebooking\movie_ticket_booking\model\User.class
+com\moviebooking\movie_ticket_booking\MovieTicketBookingApplication.class
+com\moviebooking\movie_ticket_booking\model\Booking.class
